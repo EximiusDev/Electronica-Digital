@@ -1,0 +1,52 @@
+Contenidos para la semana
+En esta sección podrán encontrar información acerca de los contenidos que deberán ir estudiando semanalmente para poder seguir la materia.
+
+Semana 1 (18/03/24 al 22/03/24)
+En esta semana veremos los temas sistemas de numeración y códigos. En la sección Tema 1 del aula virtual, podrán encontrar todo el material necesario para estudiar los temas mencionados.
+
+Para la parte teórica, se recomienda ver:
+
+Video → Clase teórica 1 - Sistemas de numeracion
+Video → Clase teórica 1 - Códigos
+Video →Clase teórica 1 - Decodificación
+Video → Clase teórica 1 - Códigos correctores
+Video → Clase teórica 1 - Códigos de línea
+
+Todas las presentaciones en formato pdf se encuentran disponibles a continuación del video. Además hay información complementaria debajo de cada video, que les recomendamos que lean las páginas y/o vean los videos ya que contienen información relevante para el curso.
+
+Para la parte práctica, se recomienda: 
+
+Realizar los ejercicios de la guía de trabajos prácticos 1 - sistémas numéricos y códigos. Esta semana solo deberán resolver hasta el ejercicio 14 inclusive.
+Ver el video →P_G01_numeros_con_signo_ej_13.
+Las dudas podrán ser evacuadas mediante la utilización de los foros disponibles en el aula virtual y en consultas sincrónicas con los docentes.
+A partir del día viernes 29/03/24 a las 6:00hs y hasta el día viernes 05/04/24 23:00hs podrán responder el cuestionario correspondiente los temas sistemas de numeración y códigos que se encuentra al final del tema.
+
+Semana 2 (25/03/24 al 29/03/23)
+En esta semana continuaremos con la práctica correspondiente a códigos y comenzaremos con el tema Álgebra de Boole. En la sección Tema 1 del aula virtual, se encuentra disponible el material para la práctica de códigos y en la sección Tema 2 está disponible el material sobre Álgebra de Boole.
+
+Para la parte teórica, se recomienda ver:
+
+Video → Clase teórica 2 - Algebra de Boole
+Video → Clase teórica 2  - Funciones lógicas
+Todas las presentaciones en formato pdf se encuentran disponibles a continuación del video. Además hay información complementaria debajo de cada video, que les recomendamos que lean las páginas y/o vean los videos ya que contienen información relevante para el curso.
+
+Para la parte práctica se recomienda:
+
+Realizar los ejercicios de la guía de trabajos prácticos 1 - sistemas numéricos y códigos. Esta semana deberán resolver desde el ejercicio 15 hasta el final de la guía.
+Ver el video →P_G01_códigos_ej_16_19.
+Ver el video →P_G01_Paridad
+Ver el video →P_G01_CRC
+Ver el video →P_G01_Hamming
+Las dudas podrán ser evacuadas mediante la utilización de los foros disponibles en el aula virtual y en consultas sincrónicas con los docentes.
+
+A partir del día viernes 12/04/24 a las 6:00hs y hasta el día viernes 19/04/24 23:00hs podrán realizar el cuestionario correspondiente a los temas de álegebra de boole.
+Semana 3 (01/04/24 al 05/04/24)
+En esta semana comenzaremos con la teoría sobre Sistemas Combinacionales. En la sección Tema 4 está disponible el material sobre Sistemas combinacionales. El Tema 3, correspondiente a Dispositivos Programables, deberán estudiarlo ustedes solos. En la sección Tema 3, encontrarán material complementario que recomendamos ver.
+
+Para la teoría sobre circuitos combinacionales, se recomienda ver:
+
+Video → Clase Teórica 3 - Circuitos combinacionales
+Todas las presentaciones en formato pdf se encuentran disponibles a continuación del video. Además hay información complementaria debajo de cada video, que les recomendamos que lean las páginas y/o vean los videos ya que contienen información relevante para el curso.
+Sobre Dispositivos Programables se recomienda ver:
+Ver el video →Video sobre desarrollos con FPGA
+Las dudas podrán ser evacuadas mediante la utilización de los foros disponibles en el aula virtual y en consultas sincrónicas con los docentes.

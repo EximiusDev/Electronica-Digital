@@ -1,0 +1,41 @@
+$date
+	Fri May 17 15:25:15 2024
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module FFJK_tb $end
+$var wire 1 ! q $end
+$var parameter 32 " DURATION $end
+$var reg 1 # j $end
+$var reg 1 $ k $end
+$scope module UUT_ffjk $end
+$var wire 1 # j $end
+$var wire 1 $ k $end
+$var reg 1 ! q $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1010 "
+$end
+#0
+$dumpvars
+x$
+x#
+x!
+$end
+#1000000
+0$
+0#
+#2000000
+0!
+1$
+#3000000
+1!
+1#
+0$

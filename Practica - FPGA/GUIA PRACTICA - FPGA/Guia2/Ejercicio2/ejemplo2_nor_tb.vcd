@@ -1,0 +1,59 @@
+$date
+	Thu Apr 11 14:56:15 2024
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module ejemplo2_nor_tb $end
+$var wire 1 ! test_x $end
+$var parameter 32 " DURATION $end
+$var reg 1 # test_a $end
+$var reg 1 $ test_b $end
+$var reg 1 % test_c $end
+$scope module UUT_ejemplo2_nor $end
+$var wire 1 # a $end
+$var wire 1 $ b $end
+$var wire 1 & c $end
+$var wire 1 ! x $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1010 "
+$end
+#0
+$dumpvars
+z&
+x%
+x$
+x#
+x!
+$end
+#100000
+0%
+0$
+0#
+#200000
+1%
+#300000
+1!
+0%
+1$
+#400000
+1%
+#500000
+0%
+0$
+1#
+#600000
+1%
+#700000
+0%
+1$
+#800000
+1%
+#1800000

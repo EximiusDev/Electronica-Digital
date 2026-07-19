@@ -1,0 +1,7 @@
+set_io --warn-no-port bus_salida[0] 1 #--output
+set_io --warn-no-port bus_salida[1] 2 #--output
+set_io --warn-no-port bus_salida[2] 3 #--output
+set_io --warn-no-port bus_entrada[3] 31 # input
+set_io --warn-no-port bus_entrada[2] 32 # input
+set_io --warn-no-port bus_entrada[1] 33 # input
+set_io --warn-no-port bus_entrada[0] 34 # input

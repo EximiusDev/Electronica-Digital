@@ -1,0 +1,130 @@
+$date
+	Fri Apr 12 17:06:21 2024
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module ejerc_3c_tb $end
+$var wire 1 ! test_x $end
+$var parameter 32 " DURATION $end
+$var reg 4 # i_b [3:0] $end
+$var reg 1 $ test_a $end
+$var reg 1 % test_b $end
+$var reg 1 & test_c $end
+$var reg 1 ' test_d $end
+$var integer 32 ( i [31:0] $end
+$scope module UUT_ejerc_3c $end
+$var wire 1 $ a $end
+$var wire 1 % b $end
+$var wire 1 & c $end
+$var wire 1 ' d $end
+$var wire 1 ! x $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1010 "
+$end
+#0
+$dumpvars
+b0 (
+x'
+x&
+x%
+x$
+bx #
+x!
+$end
+#100000
+1!
+b1 (
+0'
+0&
+0%
+0$
+b0 #
+#200000
+b10 (
+1'
+b1 #
+#300000
+b11 (
+0'
+1&
+b10 #
+#400000
+0!
+b100 (
+1'
+b11 #
+#500000
+1!
+b101 (
+0'
+0&
+1%
+b100 #
+#600000
+0!
+b110 (
+1'
+b101 #
+#700000
+b111 (
+0'
+1&
+b110 #
+#800000
+1!
+b1000 (
+1'
+b111 #
+#900000
+b1001 (
+0'
+0&
+0%
+1$
+b1000 #
+#1000000
+0!
+b1010 (
+1'
+b1001 #
+#1100000
+b1011 (
+0'
+1&
+b1010 #
+#1200000
+1!
+b1100 (
+1'
+b1011 #
+#1300000
+0!
+b1101 (
+0'
+0&
+1%
+b1100 #
+#1400000
+1!
+b1110 (
+1'
+b1101 #
+#1500000
+1!
+b1111 (
+0'
+1&
+b1110 #
+#1600000
+b10000 (
+1'
+b1111 #
+#2600000
